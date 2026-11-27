@@ -1,4 +1,4 @@
-# 🕸️ Filtración en el Procesamiento de Bioproductos
+#  Filtración en el Procesamiento de Bioproductos
 
 La filtración es una operación unitaria fundamental donde separamos partículas sólidas suspendidas en un fluido haciéndolos pasar a través de un medio poroso permeable mediante un gradiente de presión.
 
@@ -26,7 +26,7 @@ Esquema Comparativo de Flujo
 
 ---
 
-## 🧱 Filtración Convencional y Ley de Darcy
+##  Filtración Convencional y Ley de Darcy
 
 Cuando se forma una torta de espesor $L$ sobre el medio filtrante, el flujo del líquido está gobernado por la **Ley de Darcy** (1856). Para lechos cortos donde despreciamos los efectos de la gravedad, la velocidad superficial de filtración ($v$) es proporcional al gradiente de presión ($\Delta P$) e inversamente proporcional a la viscosidad ($\mu$) y al espesor del lecho ($\ell$):
 
@@ -48,7 +48,7 @@ $$\frac{1}{A} \frac{dV}{dt} = \frac{\Delta P}{\mu (R_t + R_m)}$$
 
 ---
 
-## ⏳ Filtración de Lecho Profundo
+##  Filtración de Lecho Profundo
 
 Se utiliza principalmente para procesar suspensiones diluidas, removiendo bacterias, coloides y restos celulares (muy común en la clarificación de caldos de anticuerpos monoclonales, remoción de ADN y como pre-filtro para proteger membranas esterilizantes).
 
