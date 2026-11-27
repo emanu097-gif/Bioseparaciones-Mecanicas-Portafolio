@@ -69,7 +69,7 @@ Donde:
 
 ---
 
-## ⚙️ Filtración por Lotes (Batch)
+##  Filtración por Lotes (Batch)
 
 A nivel industrial, existen dos formas principales de operar un filtro por lotes con formación de torta:
 
