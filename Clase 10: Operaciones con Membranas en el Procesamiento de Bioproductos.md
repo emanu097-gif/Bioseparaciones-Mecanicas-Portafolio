@@ -131,4 +131,3 @@ $$
 J_v = k \ln\left( \frac{C_w}{C_b} \right)
 $$
 
-*(Nota de diseño: Cuando se alcanza la concentración de gelificación en la pared, $C_w = C_g$, la ecuación permite determinar el flux limitante $J_{\text{lim}} = k \ln(C_g / C_b)$. Al graficar $J_{\text{lim}}$ contra $\ln(C_b)$ a distintas velocidades de flujo, obtenemos líneas rectas cuya pendiente negativa equivale a $-k$ y todas convergen en el eje horizontal en $\ln(C_g)$).*[cite: 34]
