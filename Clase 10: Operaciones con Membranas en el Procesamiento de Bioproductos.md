@@ -1,4 +1,4 @@
-# 🧬 Operaciones con Membranas en el Procesamiento de Bioproductos
+#  Operaciones con Membranas en el Procesamiento de Bioproductos
 
 Las membranas son barreras semipermeables delgadas que permiten fraccionar mezclas complejas a nivel microscópico y molecular. Dependiendo de la selectividad que busquemos, sirven para separar sistemas partícula-líquido, partícula-soluto, soluto-solvente o incluso soluto-soluto.
 
@@ -6,7 +6,7 @@ En la industria biotecnológica son indispensables para concentrar productos, es
 
 ---
 
-## 🔍 1. Fundamentos, Estructura y Mecanismos de Transporte
+##  1. Fundamentos, Estructura y Mecanismos de Transporte
 
 Al diseñar o seleccionar una operación con membranas, debemos evaluar las propiedades críticas de la especie que queremos retener o dejar pasar:
 * Tamaño del soluto
@@ -27,7 +27,7 @@ El transporte a través de la barrera ocurre por dos fuerzas impulsoras principa
 
 ---
 
-## 📊 2. Clasificación de los Procesos de Membrana
+##  2. Clasificación de los Procesos de Membrana
 
 Cada proceso opera en un rango distinto de tamaño de poro (o exclusión molecular) y presión transmembranal:
 
@@ -45,7 +45,7 @@ Cada proceso opera en un rango distinto de tamaño de poro (o exclusión molecul
 
 ---
 
-## ⚙️ 3. Presión Transmembranal (PTM) y Flujo Tangencial
+##  3. Presión Transmembranal (PTM) y Flujo Tangencial
 
 En la operación en flujo tangencial (*cross-flow*), el caldo circula paralelo a la membrana para barrer los sólidos y evitar que se forme una torta gruesa (a diferencia de la filtración convencional o *dead-end*, donde el flux cae continuamente hasta detenerse).
 
@@ -75,7 +75,7 @@ $$
 
 ---
 
-## 📉 4. Flux de Permeado, Ensuciamiento (Fouling) y Polarización
+##  4. Flux de Permeado, Ensuciamiento (Fouling) y Polarización
 
 ### Modelo de Flujo de Poro e Hidráulica de Membrana
 Suponiendo una membrana ideal con poros cilíndricos paralelos de longitud $l_p$ y diámetro $d_p$, el **flux volumétrico de permeado ($J_v$)** (en m³/m²·s o m/s) se rige por la ecuación de Hagen-Poiseuille:
