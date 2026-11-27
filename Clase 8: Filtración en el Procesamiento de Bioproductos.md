@@ -10,19 +10,7 @@ Dependiendo de dónde queden atrapados los sólidos y de la dirección del flujo
 * **Filtración de lecho profundo:** Los sólidos penetran en la matriz empacada y se quedan atrapados *dentro* del medio filtrante.
 * **Filtración por membrana (Flujo tangencial):** Se emplean membranas con poros muy pequeños operando con un flujo paralelo a la superficie. Esto evita que se acumule una torta gruesa, manteniendo el flujo estable y logrando concentrar el caldo (retenido) mientras pasa el líquido limpio (permeado).
 
-```text
-Esquema Comparativo de Flujo
 
-[Filtración Convencional / Dead-End]      [Filtración Tangencial / Cross-Flow]
-       Alimentación (Feed)                       Alimentación ──► ──────────────► Retenido
-               │                                                    ══════════════ (Membrana)
-               ▼                                                    │     │      │
-       ═══════════════════ (Torta)                                  ▼     ▼      ▼
-       ─────────────────── (Medio)                                Permeado (Filtrado)
-         │      │      │
-         ▼      ▼      ▼
-       Permeado (Filtrado)
-```
 
 ---
 
