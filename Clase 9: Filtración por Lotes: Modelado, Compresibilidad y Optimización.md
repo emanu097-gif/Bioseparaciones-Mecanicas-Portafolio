@@ -26,16 +26,6 @@ $$\frac{A t}{V} = \left( \frac{\mu \alpha \rho_o}{2 \Delta P} \right) \frac{V}{A
 
 $$\frac{(t - t_s) A}{(V - V_s)} = \frac{\mu \alpha \rho_o}{2 \Delta P} \frac{(V + V_s)}{A} + \frac{\mu R_m}{\Delta P}$$
 
-```text
-Perfil de Presión en Ciclo Combinado
-  ΔP │          ┌──────────────┐ (Caída de P constante)
-     │         /│              │
-     │        / │              │
-     │       /  │              │ (Descarga)
-     └──────┴───┴──────────────┴────────────► tiempo
-           0    ts
-        (Flujo cte)
-```
 
 ---
 
