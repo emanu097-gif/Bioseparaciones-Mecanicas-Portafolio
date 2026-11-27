@@ -2,7 +2,7 @@
 
 La filtración es una operación unitaria fundamental donde separamos partículas sólidas suspendidas en un fluido haciéndolos pasar a través de un medio poroso permeable mediante un gradiente de presión.
 
-## 🔍 Modalidades de Filtración
+##  Modalidades de Filtración
 
 Dependiendo de dónde queden atrapados los sólidos y de la dirección del flujo respecto al medio filtrante, distinguimos tres configuraciones principales:
 
