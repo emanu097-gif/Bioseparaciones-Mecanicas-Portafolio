@@ -98,7 +98,7 @@ $$
 * **Coeficiente de transferencia de masa ($k$):** $5.59 \times 10^{-6}\text{ m/s}$
 * **Concentración de gel ($C_g$):** $12.02\text{ mol/m}^3$
 * **Flujo máximo ($J_{\max}$):** $50.4\text{ L/m}^2\cdot\text{h}$ (dentro del rango normal de ultrafiltración)
-* **Concentración óptima:** $5.0\text{ mol/m}^3$ (experimental) / $4.42\text{ mol/m}^3$ (teórica)[cite: 36, 37, 38, 39, 40, 41, 42]
+* **Concentración óptima:** $5.0\text{ mol/m}^3$ (experimental) / $4.42\text{ mol/m}^3$ (teórica)
 
 ---
 
@@ -192,7 +192,7 @@ $$
 *(Verificación adicional: La concentración en el permeado resulta $C_p = 0.02 \times (0.2 + 0.3096)/2 = 0.0051\text{ g/L}$, lo que representa una recuperación del $99.1\%$ del plásmido en el retentado).*
 
 ### Resultado Final (Problema 2)
-* **Concentración del plásmido en el retentado ($C_r$):** $0.310\text{ g/L}$[cite: 61, 62, 65, 66, 67, 68, 69]
+* **Concentración del plásmido en el retentado ($C_r$):** $0.310\text{ g/L}$
 
 ---
 
@@ -303,7 +303,7 @@ $$
 
 ### Resultados Finales (Problema 3)
 * **a) Área de ultrafiltración necesaria ($A$):** $52.12\text{ m}^2$ (operando hasta $14\%$ para evitar gelificación en $15\%$)
-* **b) Flux promedio ($J_{\text{prom}}$):** $8.22\text{ L/m}^2\cdot\text{h}$[cite: 46, 47, 48, 49, 50, 51, 52, 53, 54, 55]
+* **b) Flux promedio ($J_{\text{prom}}$):** $8.22\text{ L/m}^2\cdot\text{h}$
 
 ---
 
@@ -359,7 +359,7 @@ $$
 
 ### Resultados Finales (Problema 4)
 * **a) Concentración final del caldo ($C_f$):** $159.0\text{ g/L}$
-* **b) Flux promedio ($J_{\text{prom}}$):** $360.59\text{ L/m}^2\cdot\text{h}$ (equivalente a $1.00 \times 10^{-4}\text{ m/s}$)[cite: 44]
+* **b) Flux promedio ($J_{\text{prom}}$):** $360.59\text{ L/m}^2\cdot\text{h}$ (equivalente a $1.00 \times 10^{-4}\text{ m/s}$)
 
 ---
 
@@ -480,7 +480,7 @@ $$
 | **b) Tubos circulares (Dittus-Boelter)** | $Sh = 0.023 Re^{0.8} Sc^{0.33}$ | $2,669$ | $6.23 \times 10^{-6}$ | $4.57 \times 10^{-6}$ | $16.46$ |
 | **Diferencia relativa** | — | $+3.6\%$ | $+3.6\%$ | $+3.6\%$ | $+3.6\%$ |
 
-Ambos modelos teóricos concuerdan estrechamente (diferencia menor al $4\%$), confirmando la consistencia del diseño hidráulico del módulo tubular[cite: 34, 44].
+Ambos modelos teóricos concuerdan estrechamente (diferencia menor al $4\%$), confirmando la consistencia del diseño hidráulico del módulo tubular.
 
 ---
 
@@ -588,4 +588,4 @@ $$
 
 ### Resultados Finales (Problema 6)
 * **a) Coeficiente de transferencia de masa ($k$):** $3.80 \times 10^{-7}\text{ m/s}$ ($3.80 \times 10^{-5}\text{ cm/s}$)
-* **b) Concentración de gel del interferón ($C_g$):** $277.0\text{ mg/mL}$ (equivalente a $277.0\text{ kg/m}^3$)[cite: 44]
+* **b) Concentración de gel del interferón ($C_g$):** $277.0\text{ mg/mL}$ (equivalente a $277.0\text{ kg/m}^3$)
