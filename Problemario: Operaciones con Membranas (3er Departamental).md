@@ -93,7 +93,6 @@ $$
 C_{\text{óptima}} = 5.0\text{ mol/m}^3
 $$
 
-*(Nota analítica: Teóricamente, derivando $J \cdot C = k C \ln(C_g/C)$ e igualando a cero, el máximo exacto ocurre en $C_{\text{ópt}} = C_g / e = 12.02 / 2.7183 = 4.42\text{ mol/m}^3$, cuyo punto experimental discreto más cercano es $5.0\text{ mol/m}^3$).*
 
 ### Resultados Finales (Problema 1)
 * **Coeficiente de transferencia de masa ($k$):** $5.59 \times 10^{-6}\text{ m/s}$
@@ -471,7 +470,7 @@ $$
 J = (6.23 \times 10^{-6}\text{ m/s}) \ln\left(\frac{2.5}{1.2}\right) = 4.57 \times 10^{-6}\text{ m/s} = 16.46\text{ L/m}^2\cdot\text{h}
 $$
 
-*(Nota comparativa: Si se contrasta adicionalmente con la regla empírica de Ottens et al. (2011), $k_c / v \approx 10^{-5} \implies k_c = 2.0 \times 10^{-5}\text{ m/s}$, la estimación empírica sobreestima aproximadamente 3.2 veces el valor teórico debido a que no penaliza la baja difusividad del polímero).*
+
 
 ### Resumen Comparativo (Problema 5)
 
@@ -515,7 +514,7 @@ $$
 J\text{ (m/s)} = \left(J_{\text{tabla}} \times 10^{-5}\text{ }\frac{\text{cm}}{\text{s}}\right) \left(\frac{1\text{ m}}{100\text{ cm}}\right) = J_{\text{tabla}} \times 10^{-7}\text{ m/s}
 $$
 
-*(Nota: Las concentraciones $C$ en $\text{mg/mL}$ son numéricamente idénticas a $\text{kg/m}^3$ o $\text{g/L}$, y como entran dentro de un logaritmo adimensional $\ln(C_g/C_b)$, conservan sus unidades originales).*
+
 
 Construimos la tabla de linealización $J$ vs. $\ln(C)$:
 
