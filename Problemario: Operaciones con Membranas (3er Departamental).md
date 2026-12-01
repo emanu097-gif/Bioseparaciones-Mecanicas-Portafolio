@@ -1,7 +1,5 @@
 #  Problemario: Operaciones con Membranas (3er Departamental)
 
-A continuación se presenta la resolución completa, paso a paso y verificada de los **6 ejercicios** correspondientes al último parcial de Bioseparaciones Mecánicas, lista para integrarse en el repositorio en formato Markdown.
-
 ---
 
 ## Problema 1: Concentración de una Enzima por Ultrafiltración (Modelo de Gelificación)
@@ -189,7 +187,6 @@ $$
 C_r = \frac{0.19928}{0.6436} = 0.3096\text{ g/L} \approx 0.310\text{ g/L}
 $$
 
-*(Verificación adicional: La concentración en el permeado resulta $C_p = 0.02 \times (0.2 + 0.3096)/2 = 0.0051\text{ g/L}$, lo que representa una recuperación del $99.1\%$ del plásmido en el retentado).*
 
 ### Resultado Final (Problema 2)
 * **Concentración del plásmido en el retentado ($C_r$):** $0.310\text{ g/L}$
