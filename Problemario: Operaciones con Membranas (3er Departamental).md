@@ -35,8 +35,6 @@ Calculamos el logaritmo natural de la concentración $\ln(C)$ y el flujo másico
 | 5.0 | $4.90 \times 10^{-6}$ | 1.6094 | $2.450 \times 10^{-5}$ |
 | 8.0 | $2.30 \times 10^{-6}$ | 2.0794 | $1.840 \times 10^{-5}$ |
 
-*(Nota metodológica: Al graficar $J$ en el eje vertical contra $\ln(C)$ en el eje horizontal, se obtiene una línea recta con pendiente negativa. Al graficar $J \cdot C$ contra $C$, se observa una curva cóncava hacia abajo que alcanza un máximo).*
-
 #### b) Coeficiente de transferencia de masa ($k$)
 De acuerdo con la teoría de la película para un modelo de capa gel ($C_w = C_g$) con rechazo total:
 
