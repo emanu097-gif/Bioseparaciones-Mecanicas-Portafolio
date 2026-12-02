@@ -1,10 +1,10 @@
-# 🧬 Tecnología de Membranas: Materiales, Aplicaciones y Equipos Industriales
+#  Tecnología de Membranas: Materiales, Aplicaciones y Equipos Industriales
 
 En el diseño y escalamiento de operaciones de separación por membranas dentro de la industria biotecnológica, seleccionar la barrera y el módulo adecuados determina el rendimiento de recuperación, la vida útil del sistema y el control del ensuciamiento (*fouling*).
 
 ---
 
-## 🔬 1. Características y Materiales de las Membranas
+##  1. Características y Materiales de las Membranas
 
 Las membranas industriales se fabrican a partir de **polímeros sintéticos** o **materiales inorgánicos (cerámicos y metálicos)**. La elección depende de la compatibilidad química con el caldo de cultivo, la resistencia térmica (esterilización con vapor o CIP) y la tendencia a adsorber proteínas.
 
@@ -26,7 +26,7 @@ Fabricados con óxidos metálicos como **alúmina ($\text{Al}_2\text{O}_3$)**, *
 
 ---
 
-## 📏 2. Tamaños de Poro, Productos Retenidos y Aplicaciones
+##  2. Tamaños de Poro, Productos Retenidos y Aplicaciones
 
 La capacidad de separación se clasifica según el diámetro de poro (en MF y UF) o el **corte molecular nominal (MWCO)** expresado en Daltons (Da) o kilodaltons (kDa):
 
@@ -39,7 +39,7 @@ La capacidad de separación se clasifica según el diámetro de poro (en MF y UF
 
 ---
 
-## ⚙️ 3. Equipos y Módulos Industriales de Membrana
+##  3. Equipos y Módulos Industriales de Membrana
 
 Para acomodar grandes áreas de filtración en espacios reducidos y controlar la polarización por concentración, las membranas se ensamblan en **cuatro configuraciones comerciales de módulos**:
 
@@ -65,7 +65,7 @@ Compuesto por miles de capilares flexibles y autosoportados (diámetro interno d
 
 ---
 
-## 📊 4. Comparativa Técnica de Módulos de Membrana
+##  4. Comparativa Técnica de Módulos de Membrana
 
 | Parámetro de Diseño | Placa y Marco (Casetes) | Espiral (*Spiral-Wound*) | Tubular | Fibra Hueca (*Hollow Fiber*) |
 | :--- | :---: | :---: | :---: | :---: |
@@ -74,4 +74,4 @@ Compuesto por miles de capilares flexibles y autosoportados (diámetro interno d
 | **Control de polarización (*fouling*)** | Bueno (por mallas) | Moderado | Excelente (flujo turbulento) | Moderado a bueno |
 | **Facilidad de limpieza (CIP / retrolavado)** | Buena (desarmable) | Difícil | Excelente (mecánica y química) | Buena (admite retrolavado) |
 | **Costo por $\text{m}^2$ de membrana** | Alto | Bajo | Muy alto | Moderado a bajo |
-| **Aplicación biotecnológica típica** | Purificación de mAbs y proteínas (UF) | Desalinización y OI de agua | Clarificación de caldos crudos con biomasa | Cosecha celular (MF) y concentración de proteínas (UF) |[cite: 74]
+| **Aplicación biotecnológica típica** | Purificación de mAbs y proteínas (UF) | Desalinización y OI de agua | Clarificación de caldos crudos con biomasa | Cosecha celular (MF) y concentración de proteínas (UF) |
