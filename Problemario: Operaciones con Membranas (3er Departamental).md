@@ -363,23 +363,23 @@ $$
 ## Problema 5: Estimación del Coeficiente de Transferencia de Masa en Membranas Tubulares
 
 ### Enunciado
-La concentración del líquido es de $1.2\%$ de sólidos y la de gelificación del polímero, de $2.5\%$ en peso. La densidad del líquido es de $1,000\text{ kg/m}^3$, la viscosidad de $1.5\text{ mPa}\cdot\text{s}$, y la difusividad del soluto es de $5.6 \times 10^{-11}\text{ m}^2/\text{s}$. Se pretende estimar el coeficiente de transferencia de masa para una instalación de membranas tubulares. La velocidad transversal del fluido es de $2\text{ m/s}$. Los módulos son de haz de tubos de membrana de $2.4\text{ cm}$ de diámetro interior y $2\text{ m}$ de longitud. Determine:
-a) El coeficiente de transferencia de masa ($k_c$) que se puede obtener para correlaciones con número de Schmidt superiores a $1,000$ ($Sc > 1,000$) y el flujo de solvente (flux $J$) que tendremos.
-b) Compárese los resultados con correlaciones específicas para tubos circulares (y con la regla empírica de Ottens *et al.*).
+La concentración del líquido es de 1.2% de sólidos y la de gelificación del polímero, de 2.5% en peso. La densidad del líquido es de 1,000 kg/m³, la viscosidad de 1.5 mPa·s, y la difusividad del soluto es de $5.6 \times 10^{-11}\text{ m}^2/\text{s}$. Se pretende estimar el coeficiente de transferencia de masa para una instalación de membranas tubulares. La velocidad transversal del fluido es de 2 m/s. Los módulos son de haz de tubos de membrana de 2.4 cm de diámetro interior y 2 m de longitud. Determine:
+a) El coeficiente de transferencia de masa que se puede obtener para correlaciones con número de Schmidt superiores a 1,000 ($Sc > 1,000$) y el flujo de solvente (flux $J$) que tendremos.
+b) Compárese los resultados con correlaciones específicas para tubos circulares.
 
 ---
 
 ### Procedimiento y Resolución
 
 #### 1. Propiedades del fluido y parámetros adimensionales
-* Concentración en el seno del fluido ($C_b$): $1.2\%$ en peso
-* Concentración de gelificación ($C_g$): $2.5\%$ en peso
-* Densidad ($\rho$): $1,000\text{ kg/m}^3$
-* Viscosidad dinámica ($\mu$): $1.5\text{ mPa}\cdot\text{s} = 1.5 \times 10^{-3}\text{ Pa}\cdot\text{s}$ (o $\text{kg/m}\cdot\text{s}$)
+* Concentración en el seno del fluido ($C_b$): 1.2% en peso
+* Concentración de gelificación ($C_g$): 2.5% en peso
+* Densidad ($\rho$): 1,000 kg/m³
+* Viscosidad dinámica ($\mu$): 1.5 mPa·s = $1.5 \times 10^{-3}\text{ Pa}\cdot\text{s}$ (o $\text{kg/m}\cdot\text{s}$)
 * Difusividad del soluto ($D$): $5.6 \times 10^{-11}\text{ m}^2/\text{s}$
-* Velocidad transversal o axial en el tubo ($v$): $2.0\text{ m/s}$
-* Diámetro interior del tubo ($d$): $2.4\text{ cm} = 0.024\text{ m}$
-* Longitud del tubo ($L$): $2.0\text{ m}$
+* Velocidad transversal o axial en el tubo ($v$): 2.0 m/s
+* Diámetro interior del tubo ($d$): 2.4 cm = 0.024 m
+* Longitud del tubo ($L$): 2.0 m
 
 Calculamos el **Número de Reynolds ($Re$)** para determinar el régimen de flujo:
 
@@ -387,97 +387,113 @@ $$
 Re = \frac{\rho \, v \, d}{\mu} = \frac{(1,000\text{ kg/m}^3)(2.0\text{ m/s})(0.024\text{ m})}{1.5 \times 10^{-3}\text{ kg/m}\cdot\text{s}} = 32,000
 $$
 
-Como $Re = 32,000 > 10,000$, el fluido opera en **régimen turbulento desarrollado**.
+Como $Re = 32,000 > 4,000$, el fluido opera en **régimen turbulento desarrollado**.
 
 Calculamos el **Número de Schmidt ($Sc$)**:
 
 $$
-Sc = \frac{\mu}{\rho \, D} = \frac{1.5 \times 10^{-3}\text{ kg/m}\cdot\text{s}}{(1,000\text{ kg/m}^3)(5.6 \times 10^{-11}\text{ m}^2/\text{s})} = 26,785.7
+Sc = \frac{\mu}{\rho \, D} = \frac{1.5 \times 10^{-3}\text{ kg/m}\cdot\text{s}}{(1,000\text{ kg/m}^3)(5.6 \times 10^{-11}\text{ m}^2/\text{s})} = 26,785.71
 $$
 
-Se verifica que $Sc = 26,786 > 1,000$.
+Se verifica la condición $Sc = 26,785.71 > 1,000$.
 
-#### 2. a) Coeficiente $k_c$ y flux de solvente ($J$) para $Sc > 1,000$
-Para flujo turbulento en conductos con números de Schmidt elevados ($Sc > 1,000$, típico de macromoléculas y polímeros en solución acuosa), se utiliza la **correlación de Deissler** (o Linton-Sherwood modificada):
+---
+
+#### 2. a) Coeficiente $k_c$ y flujo de solvente ($J$) para $Sc > 1,000$
+Debido a que las macromoléculas y polímeros en solución acuosa presentan números de Schmidt muy elevados ($Sc > 1,000$), la capa límite de concentración es sumamente delgada respecto a la capa límite hidrodinámica. Para este régimen se emplea la **correlación de Harriott y Hamilton**:
 
 $$
-Sh = \frac{k_c \, d}{D} = 0.023 \, Re^{0.875} \, Sc^{0.25}
+Sh = \frac{k_c \, d}{D} = 0.0096 \, Re^{0.913} \, Sc^{0.346}
 $$
 
 Sustituimos $Re$ y $Sc$:
 
 $$
-Sh = 0.023 \, (32,000)^{0.875} \, (26,785.7)^{0.25}
+Sh = 0.0096 \, (32,000)^{0.913} \, (26,785.71)^{0.346}
 $$
 
-Calculamos cada potencia:
-* $(32,000)^{0.875} = 8,756.34$
-* $(26,785.7)^{0.25} = 12.793$
+Calculamos cada término exponencial:
+* $(32,000)^{0.913} = 13,040.23$
+* $(26,785.71)^{0.346} = 33.9188$
 
 $$
-Sh = 0.023 \times 8,756.34 \times 12.793 = 2,576.4
+Sh = 0.0096 \times 13,040.23 \times 33.9188 = 4,246.5
 $$
 
 Despejamos el coeficiente de transferencia de masa ($k_c$):
 
 $$
-k_c = \frac{Sh \cdot D}{d} = \frac{(2,576.4)(5.6 \times 10^{-11}\text{ m}^2/\text{s})}{0.024\text{ m}} = 6.01 \times 10^{-6}\text{ m/s}
+k_c = \frac{Sh \cdot D}{d} = \frac{(4,246.5)(5.6 \times 10^{-11}\text{ m}^2/\text{s})}{0.024\text{ m}} = 9.91 \times 10^{-6}\text{ m/s}
 $$
 
-Calculamos el **flujo de solvente (flux limitante $J$)** en condiciones de gelificación utilizando la teoría de la película:
+Calculamos el **flujo de solvente (flux limitante $J$)** en condiciones de gelificación mediante la teoría de la película:
 
 $$
-J = k_c \ln\left(\frac{C_g}{C_b}\right) = (6.01 \times 10^{-6}\text{ m/s}) \ln\left(\frac{2.5}{1.2}\right)
+J = k_c \ln\left(\frac{C_g}{C_b}\right) = (9.9085 \times 10^{-6}\text{ m/s}) \ln\left(\frac{2.5}{1.2}\right)
 $$
 
 $$
-J = (6.01 \times 10^{-6}\text{ m/s})(0.73397) = 4.41 \times 10^{-6}\text{ m/s}
+J = (9.9085 \times 10^{-6}\text{ m/s})(0.73397) = 7.27 \times 10^{-6}\text{ m/s}
 $$
 
 Convertido a unidades prácticas de membrana ($\text{L/m}^2\cdot\text{h}$):
 
 $$
-J = (4.41 \times 10^{-6}\text{ m/s})(1000\text{ L/m}^3)(3600\text{ s/h}) = 15.88\text{ L/m}^2\cdot\text{h}
+J = (7.2725 \times 10^{-6}\text{ m/s})(1,000\text{ L/m}^3)(3,600\text{ s/h}) = 26.18\text{ L/m}^2\cdot\text{h}
 $$
+
+---
 
 #### 3. b) Comparación con correlaciones específicas para tubos circulares
-Para tubos circulares en régimen turbulento estándar, aplicamos la **correlación clásica de Dittus-Boelter** (analogía de Chilton-Colburn para transferencia de masa):
+Contrastamos el resultado anterior con las correlaciones estándar desarrolladas para transferencia de masa en tuberías circulares lisas en flujo turbulento:
+
+**1. Correlación de Linton-Sherwood:**
 
 $$
-Sh = \frac{k_c \, d}{D} = 0.023 \, Re^{0.8} \, Sc^{0.33}
+Sh = 0.023 \, Re^{0.83} \, Sc^{1/3}
 $$
 
-Evaluamos las potencias:
-* $(32,000)^{0.8} = 4,020.43$
-* $(26,785.7)^{0.33} = 28.865$
-
 $$
-Sh = 0.023 \times 4,020.43 \times 28.865 = 2,669.1
+Sh = 0.023 \, (32,000)^{0.83} \, (26,785.71)^{1/3} = 0.023 \times 5,480.66 \times 29.920 = 3,771.4
 $$
 
-Despejando $k_c$:
-
 $$
-k_c = \frac{(2,669.1)(5.6 \times 10^{-11}\text{ m}^2/\text{s})}{0.024\text{ m}} = 6.23 \times 10^{-6}\text{ m/s}
+k_c = \frac{(3,771.4)(5.6 \times 10^{-11}\text{ m}^2/\text{s})}{0.024\text{ m}} = 8.80 \times 10^{-6}\text{ m/s}
 $$
 
-Y el flux resultante con Dittus-Boelter es:
-
 $$
-J = (6.23 \times 10^{-6}\text{ m/s}) \ln\left(\frac{2.5}{1.2}\right) = 4.57 \times 10^{-6}\text{ m/s} = 16.46\text{ L/m}^2\cdot\text{h}
+J = (8.80 \times 10^{-6}\text{ m/s}) \ln\left(\frac{2.5}{1.2}\right) = 6.46 \times 10^{-6}\text{ m/s} = 23.25\text{ L/m}^2\cdot\text{h}
 $$
 
+**2. Correlación de Dittus-Boelter (analogía de Chilton-Colburn):**
 
+$$
+Sh = 0.023 \, Re^{0.8} \, Sc^{1/3}
+$$
 
-### Resumen Comparativo (Problema 5)
+$$
+Sh = 0.023 \, (32,000)^{0.8} \, (26,785.71)^{1/3} = 0.023 \times 4,020.43 \times 29.920 = 2,766.7
+$$
 
-| Modelo / Correlación | Ecuación Utilizada | $Sh$ | $k_c$ (m/s) | Flux $J$ (m/s) | Flux $J$ (L/m²·h) |
-| :--- | :--- | :---: | :---: | :---: | :---: |
-| **a) Turbulento ($Sc > 1,000$)** | $Sh = 0.023 Re^{0.875} Sc^{0.25}$ | $2,576$ | $6.01 \times 10^{-6}$ | $4.41 \times 10^{-6}$ | $15.88$ |
-| **b) Tubos circulares (Dittus-Boelter)** | $Sh = 0.023 Re^{0.8} Sc^{0.33}$ | $2,669$ | $6.23 \times 10^{-6}$ | $4.57 \times 10^{-6}$ | $16.46$ |
-| **Diferencia relativa** | — | $+3.6\%$ | $+3.6\%$ | $+3.6\%$ | $+3.6\%$ |
+$$
+k_c = \frac{(2,766.7)(5.6 \times 10^{-11}\text{ m}^2/\text{s})}{0.024\text{ m}} = 6.46 \times 10^{-6}\text{ m/s}
+$$
 
-Ambos modelos teóricos concuerdan estrechamente (diferencia menor al $4\%$), confirmando la consistencia del diseño hidráulico del módulo tubular.
+$$
+J = (6.46 \times 10^{-6}\text{ m/s}) \ln\left(\frac{2.5}{1.2}\right) = 4.74 \times 10^{-6}\text{ m/s} = 17.06\text{ L/m}^2\cdot\text{h}
+$$
+
+---
+
+### Tabla Comparativa y Análisis de Resultados (Problema 5)
+
+| Correlación | Ecuación | $Sh$ | $k_c$ (m/s) | Flux $J$ (m/s) | Flux $J$ (L/m²·h) | Relación $k_c / v$ |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: |
+| **a) Harriott-Hamilton ($Sc > 1,000$)** | $Sh = 0.0096\,Re^{0.913}\,Sc^{0.346}$ | 4,246.5 | $9.91 \times 10^{-6}$ | $7.27 \times 10^{-6}$ | 26.18 | $4.95 \times 10^{-6}$ |
+| **b) Linton-Sherwood** | $Sh = 0.023\,Re^{0.83}\,Sc^{1/3}$ | 3,771.4 | $8.80 \times 10^{-6}$ | $6.46 \times 10^{-6}$ | 23.25 | $4.40 \times 10^{-6}$ |
+| **b) Dittus-Boelter / Chilton-Colburn** | $Sh = 0.023\,Re^{0.8}\,Sc^{1/3}$ | 2,766.7 | $6.46 \times 10^{-6}$ | $4.74 \times 10^{-6}$ | 17.06 | $3.23 \times 10^{-6}$ |
+
+* **Conclusión técnica:** Las correlaciones convencionales de tuberías (Linton-Sherwood y Dittus-Boelter) subestiman el coeficiente de transferencia de masa entre un $11\%$ y un $35\%$ al extrapolarse a $Sc \approx 26,786$, ya que fueron ajustadas originalmente para fluidos con números de Schmidt bajos o moderados. La correlación de **Harriott-Hamilton** ($k_c = 9.91 \times 10^{-6}\text{ m/s}$, $J = 26.18\text{ L/m}^2\cdot\text{h}$) es la más representativa para ultrafiltración de macromoléculas en tubos, reflejando mediante el exponente mayor en Reynolds ($Re^{0.913}$) el efecto favorable del barrido turbulento sobre la capa límite de polarización[cite: 78, 79, 80, 81, 82].
 
 ---
 
